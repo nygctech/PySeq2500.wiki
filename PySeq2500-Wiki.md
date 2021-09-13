@@ -8,6 +8,8 @@ Pry off the front panel slowly and set aside until ready to reattach.
 Reattach front planel by sliding into place.
 Reconnect wires to door sensors/lock and then secure panel with screws.
 
+![Front Panel Screws](./images/front_panel_screws.jpg?raw=true "Front Panel Screws")
+
 ## Remove stage plate (required)
 It may be easier to access the stage if the front panel of the HiSeq is removed.
 Unscrew 3 philips head screws located on top of stage. Pry off and remove the plate.
@@ -22,4 +24,3 @@ Our flowcell design only uses the outlets 4 and 5 of each flow cell slot. To max
 
 ## Additional reagent lines (optional)
 Ports 9, 21, 22, 23, and 24 are not used on HiSeq 2500 reagent valves. Additional reagent lines can be added to these ports with 1/16 in. outer diameter PTFE tubing and 6-40 one-piece nuts/bushings (VICI, CNNF1PK). A 1 cm diameter hole was drilled into the left side of the HiSeq front panel which was used to direct additional reagent lines through to external reagent reservoirs.
-
