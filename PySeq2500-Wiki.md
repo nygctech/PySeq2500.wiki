@@ -1,7 +1,8 @@
 # HiSeq Modifications
 ## Remove front panel (optional)
 It may be easier to remove the front panel of the HiSeq for easier access to all the screws of the stage and to all the valves.
-To remove the front panel, first open the stage door and disconnect the wires to the stage door sensors/lock (located to the right of the stage).
+To remove the front panel, first open the stage door and disconnect the 8 wire connector to the stage door sensors/lock (located to the right of the stage).
+Then disconnect the tubing to TMP-A and TMP-B located under the reagent door to the left of the stage. 
 Then unscrew 2 Phillips-head screws behind the pump door and 2 Phillips-head behind the chiller door.
 Pry off the front panel slowly and set aside until ready to reattach.
 Reattach front planel by sliding into place.
