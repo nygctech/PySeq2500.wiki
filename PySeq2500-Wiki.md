@@ -2,7 +2,7 @@
 ## Remove front panel (optional)
 It may be easier to remove the front panel of the HiSeq for easier access to all the screws of the stage and to all the valves.
 To remove the front panel, first open the stage door and disconnect the wires to the stage door sensors/lock (located to the right of the stage).
-Then unscrew 2 Phillips-head screws behind the pump door and 2 Phillips-head behind chiller door.
+Then unscrew 2 Phillips-head screws behind the pump door and 2 Phillips-head behind the chiller door.
 Pry off the front panel slowly and set aside until ready to reattach.
 Reattach front planel by sliding into place.
 Reconnect wires to door sensors/lock and then secure panel with screws.
@@ -13,6 +13,9 @@ Reconnect wires to door sensors/lock and then secure panel with screws.
 
 ## Remove stage plate (required)
 It may be easier to access the stage if the front panel of the HiSeq is removed.
+
+Alternatively, the front panel of the HiSeq could be cracked open slightly by removing the 2 Phillips-head screws behind the pump door and the 2 Phillips-head screws behind the chiller door. The sample tubing and door sensor wires may be left as is. 
+
 Unscrew 3 philips head screws located on top of stage. Pry off and remove the plate.
 
 ![Stage Plate Screws](./images/stage_plate_screws.jpg?raw=true "Stage Plate Screws")
