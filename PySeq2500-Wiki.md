@@ -53,6 +53,6 @@ Our flowcell design only uses the outlets 4 and 5 of each flow cell slot. To max
 
 Tools: Needle nose pliers, 9/64 in. allen key, [tightening tool](https://www.vici.com/tools/tighten.php)(optional)
 
-Ports 9, 21, 22, 23, and 24 are not used on HiSeq 2500 reagent valves. Additional reagent lines can be added to these ports with 2.5 - 3 ft of  1/16 in. outer diameter PTFE tubing and 6-40 one-piece nuts/bushings (VICI, CNNF1PK). Remove the valve body from the actuator with the allen key for easier access to the ports. Ensure the tubing sits against the valve stator before tightening the nut with pliers/tightening tool. A 1 cm diameter hole was drilled into the left side of the HiSeq front panel which was used to direct additional reagent lines through to external reagent reservoirs.
+Ports 9, 21, 22, 23, and 24 are not used on HiSeq 2500 reagent valves which are located under the stage behind the front panel. Additional reagent lines can be added to these ports with 2.5 - 3 ft of  1/16 in. outer diameter PTFE tubing and 6-40 one-piece nuts/bushings (VICI, CNNF1PK). After removing the front panel, disconnect the valve body from the actuator with the allen key for easier access to the ports. Ensure the tubing sits against the valve stator before tightening the nut with pliers/tightening tool. A 1 cm diameter hole was drilled into the left side of the HiSeq front panel which was used to direct additional reagent lines through to external reagent reservoirs.
 
 ![Extra Reagents](./images/extra_reagents.jpg?raw=true "Extra Reagents")
