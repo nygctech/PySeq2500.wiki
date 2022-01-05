@@ -1,11 +1,14 @@
 # HiSeq Modifications
 ## Remove front panel (optional)
 It may be easier to remove the front panel of the HiSeq for easier access to all the screws of the stage and to all the valves.
-To remove the front panel, first open the stage door and disconnect the wires to the stage door sensors/lock (located to the right of the stage).
-Then unscrew 2 Phillips-head screws behind the pump door and 2 Phillips-head behind chiller door.
-Pry off the front panel slowly and set aside until ready to reattach.
-Reattach front planel by sliding into place.
-Reconnect wires to door sensors/lock and then secure panel with screws.
+
+To remove the front panel, first open the stage door and disconnect the tubing to microcentrifuge tubes A and B located under the reagent door to the left of the stage. Squeeze the beige tubing clip to disconnect the tubing from the reagent door. Then unscrew the tubing nuts from the beige clip to disconnect the tubes labeled TMP-A and TMP-B.
+
+Next unscrew 2 Phillips-head screws behind the pump door and 2 Phillips-head behind the chiller door.
+ 
+Finally pry and crack open the front panel. Do not remove it off completely yet. Disconnect the  8 wire connector labeled DOOR SENSOR-BUTTON to the stage door sensors/lock (located to the right of the stage).
+
+Pry off the front panel completely and set aside until ready to reattach.
 
 ![wires](./images/wires.jpg?raw=true "Wires")
 
@@ -13,6 +16,9 @@ Reconnect wires to door sensors/lock and then secure panel with screws.
 
 ## Remove stage plate (required)
 It may be easier to access the stage if the front panel of the HiSeq is removed.
+
+Alternatively, the front panel of the HiSeq could be cracked open slightly by removing the 2 Phillips-head screws behind the pump door and the 2 Phillips-head screws behind the chiller door. The sample tubing and door sensor wires may be left as is. 
+
 Unscrew 3 philips head screws located on top of stage. Pry off and remove the plate.
 
 ![Stage Plate Screws](./images/stage_plate_screws.jpg?raw=true "Stage Plate Screws")
