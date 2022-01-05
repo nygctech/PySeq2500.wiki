@@ -4,20 +4,23 @@ It may be easier to remove the front panel of the HiSeq for easier access to all
 
 To remove the front panel, first open the stage door and disconnect the tubing to microcentrifuge tubes A and B located under the reagent door to the left of the stage. Squeeze the beige tubing clip to disconnect the tubing from the reagent door. Then unscrew the tubing nuts from the beige clip to disconnect the tubes labeled TMP-A and TMP-B.
 
-Next unscrew 2 Phillips-head screws behind the pump door and 2 Phillips-head behind the chiller door.
- 
-Finally pry and crack open the front panel. Do not remove it off completely yet. Disconnect the  8 wire connector labeled DOOR SENSOR-BUTTON to the stage door sensors/lock (located to the right of the stage).
+![sample_tubing](./images/sample_tubing.jpg?raw=true "Sample Tubing")
 
-Pry off the front panel completely and set aside until ready to reattach.
+Next unscrew 2 Phillips-head screws behind the pump door and 2 Phillips-head behind the chiller door.
+
+![Front Panel Screws](./images/front_panel_screws.jpg?raw=true "Front Panel Screws")
+
+Finally pry and crack open the front panel. Do not remove it off completely yet. Disconnect the  8 wire connector labeled DOOR SENSOR-BUTTON to the stage door sensors/lock (located to the right of the stage).
 
 ![wires](./images/wires.jpg?raw=true "Wires")
 
-![Front Panel Screws](./images/front_panel_screws.jpg?raw=true "Front Panel Screws")
+Pry off the front panel completely and set aside until ready to reattach.
+
 
 ## Remove stage plate (required)
 It may be easier to access the stage if the front panel of the HiSeq is removed.
 
-Alternatively, the front panel of the HiSeq could be cracked open slightly by removing the 2 Phillips-head screws behind the pump door and the 2 Phillips-head screws behind the chiller door. The sample tubing and door sensor wires may be left as is. 
+Alternatively, the front panel of the HiSeq could be cracked open slightly by removing the 2 Phillips-head screws behind the pump door and the 2 Phillips-head screws behind the chiller door. The sample tubing and door sensor wires may be left as is.
 
 Unscrew 3 philips head screws located on top of stage. Pry off and remove the plate.
 
@@ -36,6 +39,6 @@ Our flowcell design only uses the outlets 4 and 5 of each flow cell slot. To max
 ![Tie Pump Lines](./images/tie_pump_lines.jpg?raw=true "Tie Pump Lines")
 
 ## Additional reagent lines (optional)
-Ports 9, 21, 22, 23, and 24 are not used on HiSeq 2500 reagent valves. Additional reagent lines can be added to these ports with 1/16 in. outer diameter PTFE tubing and 6-40 one-piece nuts/bushings (VICI, CNNF1PK). A 1 cm diameter hole was drilled into the left side of the HiSeq front panel which was used to direct additional reagent lines through to external reagent reservoirs.
+Ports 9, 21, 22, 23, and 24 are not used on HiSeq 2500 reagent valves. Additional reagent lines can be added to these ports with 2.5 - 3 ft of  1/16 in. outer diameter PTFE tubing and 6-40 one-piece nuts/bushings (VICI, CNNF1PK). A 1 cm diameter hole was drilled into the left side of the HiSeq front panel which was used to direct additional reagent lines through to external reagent reservoirs.
 
 ![Extra Reagents](./images/extra_reagents.jpg?raw=true "Extra Reagents")
