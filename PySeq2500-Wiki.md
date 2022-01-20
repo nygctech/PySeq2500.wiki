@@ -45,7 +45,7 @@ Resecure the stage plate.
 
 Tools: [Flanging tool](https://www.vici.com//cfit/cfit_lp_kits.php), Needle nose pliers (optional)
 
-Our flowcell design only uses the outlets 4 and 5 of each flow cell slot. To maximize the capacity of the pump, inlets 1-4 and 5-8 of the pump are tied to outlets 4 and 5 of the flow cell respectively with 5 port port PEEK manifold (VICI, C5M1PK), ¼-28 flanged tube fittings with washers (VICI, CF-1A and CF-W1), and 1/16 in. OD PTFE tubing.
+Our flowcell design only uses outlets 4 and 5 of each flow cell slot. To maximize the capacity of the pump, inlets 1-4 and 5-8 of the pump are tied to outlets 4 and 5 of the flow cell respectively with a 5 port PEEK manifold (VICI, C5M1PK), ¼-28 flanged tube fittings with washers (VICI, CF-1A and CF-W1), and 1/16 in. OD PTFE tubing.
 
 ![Tie Pump Lines](./images/tie_pump_lines.jpg?raw=true "Tie Pump Lines")
 
